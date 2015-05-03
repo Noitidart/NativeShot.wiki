@@ -1,0 +1,1 @@
+Native hotkey support
