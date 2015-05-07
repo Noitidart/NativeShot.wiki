@@ -1,4 +1,4 @@
-The reason this is needed is because the screenshot add-ons that currently exist out there either take a screenshot of just the website contents, or they use native files and are very buggy (ie: LightShot).
+The reason this is needed is because the screenshot add-ons that currently exist out there either take a screenshot of just the website contents, or they use native files and are very buggy (ie: LightShot). These add-ons also coerce you into using their services (ie: LightShot gives you link through http://prntscr.com/ instead of direct to imgur or other location).
 
 ### Planned Features
 * Native hotkey support (so like even if user focus is not in Firefox, and the user pressed F10, then it would take the screenshot)
