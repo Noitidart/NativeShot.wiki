@@ -1,10 +1,28 @@
 The reason this is needed is because the screenshot add-ons that currently exist out there either take a screenshot of just the website contents, or they use native files and are very buggy (ie: LightShot). These add-ons also coerce you into using their services (ie: LightShot gives you link through http://prntscr.com/ instead of direct to imgur or other location).
 
 ### Planned Features
-* Native hotkey support (so like even if user focus is not in Firefox, and the user pressed F10, then it would take the screenshot)
+* Native Hotkey Support
+  * Even if user focus is not in Firefox, and the user presses like F10, then it should trigger "Left Click" on toolbar button
+* Toolbar Button
+  * Left Click
+    * Immediately freeze and pull up editor
+  * Middle Click
+    * Allow custom time entry delayed freeze/editor
+  * Right Click
+    * Use default time delayed freeze/editor
+  * Multiple Middle/Right Clicks
+    * Should queue/stack time delayed's
+    * When the editor is showing
+      *  *NEEDS FURTHER THOUGHT*
+         * All timers in queue should be paused
+         * Screenshot should continue to be taken in background and then shown in queue in Editor
 * Allow copy to clipboard
 * Editor
   * Edit Toolbar
+    * Load Previous
+      * Option asking how many previous screenshots to keep in memory, so user can re-visit
+      * If queued screenshots are taken they should be added, but should not push out older ones from memory until user actually "visits" the taken screenshot
+      * Remove from memory the older previous ones on exit of editor, meaning if queued shots taken and cut off was 10 images, but now its at 20 images because 10 queued ones got added while editor was open, and the user viewed all new 10, dont push out the old 10 until editor close
     * Portion Selection
       * Should offer shape selection (rectangular) and lasso selection
       * Smart Window Selection
@@ -17,6 +35,8 @@ The reason this is needed is because the screenshot add-ons that currently exist
     * Similar Image Search
     * Copy to Clipboard
     * Print
+    * Refresh
+    * Cancel & Exit Editor (Hotkey: Esc)
 
 ### Features in Brainstorming Stages
 * Pick area functionality
