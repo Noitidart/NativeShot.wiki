@@ -8,7 +8,8 @@ The reason this is needed is because the screenshot add-ons that currently exist
     * Smart Window Selection
       * After screen is frozen and edit environment is entered, the js-ctypes should have taken coords of all windows, so users can easily select a window rather then have to try to perfectly crop the window
   * Action Toolbar
-    ###### If use right clicks, then don't exit editor but allow multiple actions, if user left clicks, exit editor and execute action
+
+    > If use right clicks, then don't exit editor but allow multiple actions, if user left clicks, exit editor and execute action
     * Share
     * Print
     * Similar Image Search
