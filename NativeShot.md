@@ -9,9 +9,6 @@ The reason this is needed is because the screenshot add-ons that currently exist
   * Allow freeze then pick area
   * Allow keeping things live while picking area
 
-### Will Not Implement Features
-* Allow full webpage screenshot
-
 ### Import from my old addon ideas wiki
 ###### This is my old writeup and I need to format and move things to above sections from here
 * Allow keypress to take shot
