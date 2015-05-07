@@ -16,7 +16,6 @@ The reason this is needed is because the screenshot add-ons that currently exist
       *  *NEEDS FURTHER THOUGHT*
          * All timers in queue should be paused
          * Screenshot should continue to be taken in background and then shown in queue in Editor
-* Allow copy to clipboard
 * Editor
   * Edit Toolbar
     * Load Previous
