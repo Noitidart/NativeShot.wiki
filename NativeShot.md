@@ -4,9 +4,16 @@ The reason this is needed is because the screenshot add-ons that currently exist
 * Native hotkey support (so like even if user focus is not in Firefox, and the user pressed F10, then it would take the screenshot)
 * Allow copy to clipboard
 * Editor
-  * Tools
+  * Edit Toolbar
     * Smart Window Selection
       * After screen is frozen and edit environment is entered, the js-ctypes should have taken coords of all windows, so users can easily select a window rather then have to try to perfectly crop the window
+  * Action Toolbar
+    ###### If use right clicks, then don't exit editor but allow multiple actions, if user left clicks, exit editor and execute action
+    * Share
+    * Print
+    * Similar Image Search
+    * Copy to Clipboard
+    * Print
 
 ### Features in Brainstorming Stages
 * Pick area functionality
