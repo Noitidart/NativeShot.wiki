@@ -7,7 +7,7 @@ The reason this is needed is because the screenshot add-ons that currently exist
 ### Features in Brainstorming Stages
 * Pick area functionality
   * Allow freeze then pick area
-  * Allow keeping things live then pick area
+  * Allow keeping things live while pick area
 
 ### Import from my old addon ideas wiki
 ###### This is my old writeup and I need to format and move things to above sections from here
