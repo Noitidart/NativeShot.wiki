@@ -1,6 +1,7 @@
 The reason this is needed is because the screenshot add-ons that currently exist out there either take a screenshot of just the website contents, or they use native files and are very buggy (ie: LightShot). These add-ons also coerce you into using their services (ie: LightShot gives you link through http://prntscr.com/ instead of direct to imgur or other location).
 
 ### Planned Features
+* Multiple Monitor Support
 * Native Hotkey Support
   * Even if user focus is not in Firefox, and the user presses like F10, then it should trigger "Left Click" on toolbar button
 * Toolbar Button
