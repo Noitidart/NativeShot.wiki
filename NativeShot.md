@@ -27,6 +27,21 @@ The reason this is needed is because the screenshot add-ons that currently exist
       * Should offer shape selection (rectangular) and lasso selection
       * Smart Window Selection
         * After screen is frozen and edit environment is entered, the js-ctypes should have taken coords of all windows, so users can easily select a window rather then have to try to perfectly crop the window
+      * Drawing
+
+        > * Each drawing should get it's own layer so it can be moved around, sized, color changed, opacity, thickness/weight changed, or resized
+        > * Holding alt/ctrl/shift during resize should do symtery etc
+        > * Arrow keys should move, holding alt/ctrl/shift should do like 1px move, 10px, 40px move
+        > * Holding alt/ctrl/shift should do straight lines
+        * Line
+          * Allow control over head angle
+        * Text
+        * Shapes
+        * Blur
+        * Color
+        * Pencil/Free Draw
+        * Shape/Lasso Selection
+          * Selection should then be fillable/blurrable on single click
   * Action Toolbar
 
     > If use right clicks, then don't exit editor but allow multiple actions, if user left clicks, exit editor and execute action
@@ -37,6 +52,7 @@ The reason this is needed is because the screenshot add-ons that currently exist
     * Print
     * Refresh
     * Cancel & Exit Editor (Hotkey: Esc)
+    * Upload
 
 ### Features in Brainstorming Stages
 * Pick area functionality
