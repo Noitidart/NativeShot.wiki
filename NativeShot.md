@@ -49,6 +49,7 @@ The reason this is needed is because the screenshot add-ons that currently exist
     * Refresh
     * Cancel & Exit Editor (Hotkey: Esc)
     * Upload
+    * Save to Disk
 
 ### Features in Brainstorming Stages
 * Pick area functionality
