@@ -1,4 +1,4 @@
-The reason this is needed is because the screenshot add-ons that currently exist out there either take a screenshot of just the website contents, or they use native files and are very buggy (ie: LightShot). These add-ons also coerce you into using their services (ie: LightShot gives you link through http://prntscr.com/ instead of direct to imgur or other location).
+The reason this is needed is because the screenshot add-ons that currently exist out there either take a screenshot of just the website contents, or they use native files and are very buggy (ie: LightShot). These add-ons also coerce you into using their services (ie: LightShot gives you link through http://prntscr.com/ instead of direct to imgur or other location). The last but key reason for this add-on is that no screenshot addon supports multiple monitors.
 
 ### Planned Features
 * Multiple Monitor Support
