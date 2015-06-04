@@ -51,7 +51,9 @@ The reason this is needed is because the screenshot add-ons that currently exist
     * Refresh
     * Cancel & Exit Editor (Hotkey: Esc)
     * Upload
+      * Copy to clipboard the uploaded url
     * Save to Disk
+      * Copy to clipboard the file uri of where it was saved to
 
 ### Features in Brainstorming Stages
 * Pick area functionality
