@@ -1,5 +1,5 @@
-* [ ] dashboard: trash btn on non-img-in-izo-container elements so user can reset count
+* [x] dashboard: trash btn on non-img-in-izo-container elements so user can reset count
 * [ ] dashboard: date slider and filter izo-container per that
-* [ ] dashboard: make the log counts update after remove/delete
+* [x] dashboard: make the log counts update after remove/delete
 * [ ] dashboard: show no results messages on izo-container filter
 * [ ] options: text of quick save folder should be made to fit if too long, do not ellipses though so user can highlight and copy (it has the proper format from sup to span so user can highlight copy and paste to jump to that directory)
