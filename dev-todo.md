@@ -5,4 +5,6 @@
 * [ ] options: text of quick save folder should be made to fit if too long, do not ellipses though so user can highlight and copy (it has the proper format from sup to span so user can highlight copy and paste to jump to that directory)
 * [ ] twitter signed error handling
 * [x] linux beta version window wand
+  * [x] bonus of super perf enhancement on the bgra to rgba here
+    * [ ] based on this, apply it to osx and windows
 * [ ] remember/recall-remembered selection
