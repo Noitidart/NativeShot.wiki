@@ -8,3 +8,4 @@
   * [x] bonus of super perf enhancement on the bgra to rgba here
     * [ ] based on this, apply it to osx and windows
 * [ ] remember/recall-remembered selection
+* [ ] make print preview go to new window, so can support multiple print previews, right now its only single and it overrides the most recent browser window, not good
