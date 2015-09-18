@@ -4,5 +4,5 @@
 * [x] dashboard: show no results messages on izo-container filter
 * [ ] options: text of quick save folder should be made to fit if too long, do not ellipses though so user can highlight and copy (it has the proper format from sup to span so user can highlight copy and paste to jump to that directory)
 * [ ] twitter signed error handling
-* [ ] linux beta version window wand
+* [x] linux beta version window wand
 * [ ] remember/recall-remembered selection
