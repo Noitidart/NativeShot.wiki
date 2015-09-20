@@ -10,3 +10,7 @@
 * [ ] remember/recall-remembered selection
 * [ ] make print preview go to new window, so can support multiple print previews, right now its only single and it overrides the most recent browser window, not good
 * [ ] delete refUAPEntry on close. for sure after succesful tweet. but if user closes it before, then im thinking it should abort.
+* [ ] add google drive
+* [ ] add dropbox
+* [ ] add one drive
+* [ ] add facebook
