@@ -80,11 +80,11 @@ History of Twitter responses, so  I can get the image urls
       </div>
    </div>
 </li>
-
-
 ```
+
 * Sometime in November to December 2015 - Twitter changed their response after tweet, no longer `data-img-src` it is now `data-image-url`. The data is now:
-    ```
+
+  ```
  <li class="js-stream-item stream-item stream-item
 " data-item-id="679624924999225344" id="stream-item-tweet-679624924999225344" data-item-type="tweet">
       
