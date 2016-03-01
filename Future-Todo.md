@@ -19,3 +19,6 @@
 * [ ] Redo canvas editor per these tutorials:
   * http://simonsarris.com/blog/510-making-html5-canvas-useful
     * After mimicing that, see how he resized stuff here - http://simonsarris.com/blog/225-canvas-selecting-resizing-shape
+
+## Anytime
+*  On options.xhtml the text of quick save folder should be made to fit if too long, do not ellipses though so user can highlight and copy (it has the proper format from sup to span so user can highlight copy and paste to jump to that directory)
