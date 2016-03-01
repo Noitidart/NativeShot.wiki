@@ -19,7 +19,23 @@
 * [ ] Redo canvas editor per these tutorials:
   * http://simonsarris.com/blog/510-making-html5-canvas-useful
     * After mimicing that, see how he resized stuff here - http://simonsarris.com/blog/225-canvas-selecting-resizing-shape
-  * The editor should be a cross of LightShot, Nimbus, and Easy Screenshot editors
+* The editor should be a cross of LightShot, Nimbus, and Easy Screenshot editors
+  * Each object drawn, should be re-selectable and modified by any new settings applied from the toolbar.
+    * Clicking on an object brings it to the front most of any other objects.
+* Tools
+  * Marker
+  * Color - eyedropper
+  * Color Transparency
+  * Line Thickness (affects marker and shape borders)
+  * Shadow - size/distance/color/transparency
+  * Line - arrow on start/arrow on end/arrow
+  * Shape - square/rounded square/circle/fill color+transparency [the picker for fill color+transparency shoul be same as color from above, it should also offer eyedropper)
+  * Blur - gausian/mosaic
+  * Numbering Objects - Click an unnumbered object to give it a number; Click a numbered object to remove the number; The numbering is recounted on each change
+  * Undo - all
+  * Redo
+  * Feature Size - enlarge/small (affects toolbar, and resize drop points, maybe not the selection stroke border but think about it)
+
 
 ## Anytime
 * [ ] On options.xhtml the text of quick save folder should be made to fit if too long, do not ellipses though so user can highlight and copy (it has the proper format from sup to span so user can highlight copy and paste to jump to that directory)
