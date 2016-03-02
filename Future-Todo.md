@@ -6,6 +6,8 @@
 * [ ] trash icon for trashing, delete icon for deleting
 * [ ] connect buttons up for user interaction/progress-updates
 * [ ] While a oauth flow is pending, it should block all other requests to that same oauth flow (from other buttons). It should set those buttons to the same state.
+* [ ] If uploaded to multiple accounts. and user is current session is acct A. and on options page they are delting an image uploaded to acct B. then tell them wrong account, and restart browser and pick other acct or something, i have no yet implemented the sliphover on top so i cant do user ineraction there. that sliphover on top is planed for 1.7
+* [ ] work to get screenname and uid for all routes of oauth
 
 ## 1.7
 * [ ] System global hotkey (with key listener during key selection)
