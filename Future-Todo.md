@@ -1,5 +1,6 @@
 ### 1.6
-* [ ] `nodata:` should become `nobtn:` and worker `getBtnStore` should work with it, but all this needs is the deferred stuff, no need for data or other stuff.
+* [x] `nodata:` should become `nobtn:` and worker `getBtnStore` should work with it, but all this needs is the deferred stuff, no need for data or other stuff.
+  * [ ] rename `nodata:` to `nobtn:`
 * [ ] dont tie fhr to btn from start. fhr is ONLY needed for auth function, it should tie it in here, and destroy it here, and if not yet destroyed it should set up the btn close to handle this destroy (just push to its unloaders OR just test if it has a FHR then destroy it)
 * [x] detect errors and handle on api
   * [x] especially dropbox upload getting 400 and data.object of failed to connect to db, retry on that without user inform
@@ -7,7 +8,7 @@
 * [x] trash icon for trashing, delete icon for deleting
 * [x] connect buttons up for user interaction/progress-updates
 * [ ] While a oauth flow is pending, it should block all other requests to that same oauth flow (from other buttons). It should set those buttons to the same state.
-* [ ] If uploaded to multi accounts. If on options.xhtml and hit delete, it should auth that acct. But NOT pick it. Picking should still be offered to user from a btn if they havent picked yet.
+* [x] If uploaded to multi accounts. If on options.xhtml and hit delete, it should auth that acct. But NOT pick it. Picking should still be offered to user from a btn if they havent picked yet.
 * [x] work to get screenname and uid for all routes of oauth
 
 ### 1.7
