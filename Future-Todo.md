@@ -48,7 +48,7 @@
 * [ ] if on autoretry, resume has to come into like meta. then handle this. right now i put this to low priority, because if it fails it will fail on img insert. and meta is called after img insert.
 
 ### Old Todo
-My old todo removed from main NativeShot wiki page
+This was my initial brainstorming. It's now here just for my reference, as it MAY be useful. A big MAY, it probably is useless.
 > ### Planned Features
 > * Multiple Monitor Support
 >   * When create drawing editor canvas, create a single canvas from the top-left most coord to the bottom-right most coord
