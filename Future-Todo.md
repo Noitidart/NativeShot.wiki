@@ -1,13 +1,14 @@
 ## 1.6
-* [ ] when save-browse and do replace, on `addEntryToLog` I should replace the entry IF a pervious entry exists for it
-* [ ] detect errors and handle on api
-  * [ ] especially dropbox upload getting 400 and data.object of failed to connect to db, retry on that without user inform
+* [ ] `nodata:` should become `nobtn:` and worker `getBtnStore` should work with it, but all this needs is the deferred stuff, no need for data or other stuff.
+* [ ] dont tie fhr to btn from start. fhr is ONLY needed for auth function, it should tie it in here, and destroy it here, and if not yet destroyed it should set up the btn close to handle this destroy (just push to its unloaders OR just test if it has a FHR then destroy it)
+* [x] detect errors and handle on api
+  * [x] especially dropbox upload getting 400 and data.object of failed to connect to db, retry on that without user inform
   * [ ] initial not-logged-in on imgur, navigate to imgur then let it load, then try again, if still, then prompt user
-* [ ] trash icon for trashing, delete icon for deleting
-* [ ] connect buttons up for user interaction/progress-updates
+* [x] trash icon for trashing, delete icon for deleting
+* [x] connect buttons up for user interaction/progress-updates
 * [ ] While a oauth flow is pending, it should block all other requests to that same oauth flow (from other buttons). It should set those buttons to the same state.
-* [ ] If uploaded to multiple accounts. and user is current session is acct A. and on options page they are delting an image uploaded to acct B. then tell them wrong account, and restart browser and pick other acct or something, i have no yet implemented the sliphover on top so i cant do user ineraction there. that sliphover on top is planed for 1.7
-* [ ] work to get screenname and uid for all routes of oauth
+* [ ] If uploaded to multi accounts. If on options.xhtml and hit delete, it should auth that acct. But NOT pick it. Picking should still be offered to user from a btn if they havent picked yet.
+* [x] work to get screenname and uid for all routes of oauth
 
 ## 1.7
 * [ ] System global hotkey (with key listener during key selection)
@@ -42,3 +43,5 @@
 ## Anytime
 * [ ] On options.xhtml the text of quick save folder should be made to fit if too long, do not ellipses though so user can highlight and copy (it has the proper format from sup to span so user can highlight copy and paste to jump to that directory)
 * [ ] Filter main.xhtml images by date
+* [ ] when save-browse and do replace, on `addEntryToLog` I should replace the entry IF a pervious entry exists for it
+* [ ] if a window that has the FHR is closed, handle this
