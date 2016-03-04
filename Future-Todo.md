@@ -45,3 +45,4 @@
 * [ ] Filter main.xhtml images by date
 * [ ] when save-browse and do replace, on `addEntryToLog` I should replace the entry IF a pervious entry exists for it
 * [ ] if a window that has the FHR is closed, handle this
+* [ ] if on autoretry, resume has to come into like meta. then handle this. right now i put this to low priority, because if it fails it will fail on img insert. and meta is called after img insert.
