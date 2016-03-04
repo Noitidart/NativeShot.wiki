@@ -1,4 +1,4 @@
-## 1.6
+### 1.6
 * [ ] `nodata:` should become `nobtn:` and worker `getBtnStore` should work with it, but all this needs is the deferred stuff, no need for data or other stuff.
 * [ ] dont tie fhr to btn from start. fhr is ONLY needed for auth function, it should tie it in here, and destroy it here, and if not yet destroyed it should set up the btn close to handle this destroy (just push to its unloaders OR just test if it has a FHR then destroy it)
 * [x] detect errors and handle on api
@@ -10,7 +10,7 @@
 * [ ] If uploaded to multi accounts. If on options.xhtml and hit delete, it should auth that acct. But NOT pick it. Picking should still be offered to user from a btn if they havent picked yet.
 * [x] work to get screenname and uid for all routes of oauth
 
-## 1.7
+### 1.7
 * [ ] System global hotkey (with key listener during key selection)
 * [ ] Share to facebook support
 * [ ] Sliphover ontop of the option box when have a list of options to pick from or API calls to show status of operations
@@ -19,7 +19,7 @@
 * [ ] Async XHR in workers
 * [ ] On main.xhtml when click delete it should show another sliphover on top of it to show the status
 
-## 1.8
+### 1.8
 * [ ] Redo canvas editor per these tutorials:
   * http://simonsarris.com/blog/510-making-html5-canvas-useful
     * After mimicing that, see how he resized stuff here - http://simonsarris.com/blog/225-canvas-selecting-resizing-shape
