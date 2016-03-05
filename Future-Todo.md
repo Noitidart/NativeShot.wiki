@@ -12,7 +12,7 @@
 * [x] work to get screenname and uid for all routes of oauth
 
 ### 1.7
-* [ ] System global hotkey (with key listener during key selection)
+* [ ] System global hotkey (with key listener during key selection on options page)
 * [ ] Share to facebook support
 * [ ] Sliphover ontop of the option box when have a list of options to pick from or API calls to show status of operations
   * [ ] Options to pick which folder on imgur/dropbox/gdrive the file is uploaded into
@@ -47,6 +47,7 @@
 * [ ] when save-browse and do replace, on `addEntryToLog` I should replace the entry IF a pervious entry exists for it
 * [ ] if a window that has the FHR is closed, handle this
 * [ ] if on autoretry, resume has to come into like meta. then handle this. right now i put this to low priority, because if it fails it will fail on img insert. and meta is called after img insert.
+* [ ] Bring old twitter notification system to the new attn bar system
 
 ### Old Todo
 This was my initial brainstorming. It's now here just for my reference, as it MAY be useful. A big MAY, it probably is useless.
