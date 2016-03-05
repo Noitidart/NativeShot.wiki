@@ -4,7 +4,7 @@
 * [ ] dont tie fhr to btn from start. fhr is ONLY needed for auth function, it should tie it in here, and destroy it here, and if not yet destroyed it should set up the btn close to handle this destroy (just push to its unloaders OR just test if it has a FHR then destroy it) **_Decided not to land this in v1.6 will land later_**
 * [x] detect errors and handle on api
   * [x] especially dropbox upload getting 400 and data.object of failed to connect to db, retry on that without user inform
-  * [ ] initial not-logged-in on imgur, navigate to imgur then let it load, then try again, if still, then prompt user
+  * [x] initial not-logged-in on imgur, navigate to imgur then let it load, then try again, if still, then prompt user
 * [x] trash icon for trashing, delete icon for deleting
 * [x] connect buttons up for user interaction/progress-updates
 * [ ] While a oauth flow is pending, it should block all other requests to that same oauth flow (from other buttons). It should set those buttons to the same state. **_Decided not to land this in v1.6 will land later_**
