@@ -48,6 +48,7 @@
 * [ ] if a window that has the FHR is closed, handle this
 * [ ] if on autoretry, resume has to come into like meta. then handle this. right now i put this to low priority, because if it fails it will fail on img insert. and meta is called after img insert.
 * [ ] Bring old twitter notification system to the new attn bar system
+* [ ] If anything is bad in the bar, make the bar red, if not then make it gray. if anything pending, make it yellow.
 
 ### Old Todo
 This was my initial brainstorming. It's now here just for my reference, as it MAY be useful. A big MAY, it probably is useless.
