@@ -52,4 +52,7 @@
 * [ ] Complete the localzation, v1.6 had so much new stuff, I didn't keep up with the localization
 * [ ] Twitter is currently listening on core.addon.id as well, when I hook it up to new attn bar module I should diffrentiate that
 * [ ] Introduced with v1.6, if go save browse, the attn bar for "Saving" is shown, but if cancel its not undone
-
+* [ ] Android support, I am very close and if anyone knows JNI and would like to help I would really appreciate it, here is my work so far: https://gist.github.com/Noitidart/cb6e7c3a102784d04262#file-_ff-addon-snippet-jniscreenshot-js
+* [ ] Fix the quirks on Linux where the special UI (Dock/Taskbar) is in front of the canvas editor, seeming like you cant select in that portion, however you can, clicking there will not click the taskbar.
+* [ ] Fix quirk on Mac OS X when it slides over after delayed screenshot and you focused another app that is fullscreen.
+* [ ] * Fix quirk on Microsoft Windows, if the user is using a non-default DPI setting, the editor is blurry. (there is no blurriness on the image after processing though so dont worry, the blur is only on the editor)
