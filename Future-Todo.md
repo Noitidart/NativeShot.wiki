@@ -49,6 +49,9 @@
 * [ ] if on autoretry, resume has to come into like meta. then handle this. right now i put this to low priority, because if it fails it will fail on img insert. and meta is called after img insert.
 * [ ] Bring old twitter notification system to the new attn bar system
 * [ ] If anything is bad in the bar, make the bar red, if not then make it gray. if anything pending, make it yellow.
+* [ ] Complete the localzation, v1.6 had so much new stuff, I didn't keep up with the localization
+* [ ] Twitter is currently listening on core.addon.id as well, when I hook it up to new attn bar module I should diffrentiate that
+* [ ] Introduced with v1.6, if go save browse, the attn bar for "Saving" is shown, but if cancel its not undone
 
 ### Old Todo
 This was my initial brainstorming. It's now here just for my reference, as it MAY be useful. A big MAY, it probably is useless.
