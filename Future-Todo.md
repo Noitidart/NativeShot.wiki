@@ -13,6 +13,9 @@
 
 ### 1.7
 * [ ] System global hotkey (with key listener during key selection on options page)
+  * [x] Windows
+  * [ ] Linux
+  * [x] Mac
 
 ### 1.8
 * [ ] Redo canvas editor per these tutorials:
