@@ -12,10 +12,12 @@
 * [x] work to get screenname and uid for all routes of oauth
 
 ### 1.7
-* [ ] System global hotkey (with key listener during key selection on options page)
+* [ ] System global hotkey
   * [x] Windows
   * [ ] Linux
   * [x] Mac
+* [x] Option to toggle it on of
+  * [ ] In future consider offering user to change hotkey, right now it hardcoded as PrntScrn button on Windows/Linux and Command+3 on Mac
 
 ### 1.8
 * [ ] Redo canvas editor per these tutorials:
