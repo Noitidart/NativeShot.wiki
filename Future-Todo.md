@@ -12,10 +12,8 @@
 * [x] work to get screenname and uid for all routes of oauth
 
 ### 1.7
-* [ ] System global hotkey
-  * [x] Windows
-  * [ ] Linux
-  * [x] Mac
+* [x] System global hotkey
+  * [ ] On Linux, figure out how to test if its already grabbed before starting `XPending` check. Because if its already grabbed, some linux distros crash, see - http://stackoverflow.com/questions/36529411/test-if-xgrabkey-is-already-grabbed-without-xseterrorhandler
 * [x] Option to toggle it on of
   * [ ] In future consider offering user to change hotkey, right now it hardcoded as PrntScrn button on Windows/Linux and Command+3 on Mac
 
