@@ -13,12 +13,6 @@
 
 ### 1.7
 * [ ] System global hotkey (with key listener during key selection on options page)
-* [ ] Share to facebook support
-* [ ] Sliphover ontop of the option box when have a list of options to pick from or API calls to show status of operations
-  * [ ] Options to pick which folder on imgur/dropbox/gdrive the file is uploaded into
-  * [ ] Option to pick Tesseract language
-* [ ] Async XHR in workers
-* [ ] On main.xhtml when click delete it should show another sliphover on top of it to show the status
 
 ### 1.8
 * [ ] Redo canvas editor per these tutorials:
@@ -40,6 +34,14 @@
   * Undo - all
   * Redo
   * Feature Size - enlarge/small (affects toolbar, and resize drop points, maybe not the selection stroke border but think about it)
+
+### 1.9
+* [ ] Share to facebook support
+* [ ] Sliphover ontop of the option box when have a list of options to pick from or API calls to show status of operations
+  * [ ] Options to pick which folder on imgur/dropbox/gdrive the file is uploaded into
+  * [ ] Option to pick Tesseract language
+* [ ] Async XHR in workers
+* [ ] On main.xhtml when click delete it should show another sliphover on top of it to show the status
 
 ### Anytime
 * [ ] On options.xhtml the text of quick save folder should be made to fit if too long, do not ellipses though so user can highlight and copy (it has the proper format from sup to span so user can highlight copy and paste to jump to that directory)
