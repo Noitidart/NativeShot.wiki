@@ -65,4 +65,4 @@
 * [ ] Fix quirk on Microsoft Windows, if the user is using a non-default DPI setting, the editor is blurry. (there is no blurriness on the image after processing though so dont worry, the blur is only on the editor)
 * [ ] Option to show/hide cursor in the screenshot
 * [ ] Switch up all X11 to XCB so it's thread safe for sure (right now i dont know why but x11 calls are not crashing it, i heard maybe its possible to do gfx related work from x11 on another thrad, but dont count it - just go xcb its for sure thread safe)
-* [*] Tie ocr to notification bar
+* [x] Tie ocr to notification bar
