@@ -25,18 +25,19 @@
   * Each object drawn, should be re-selectable and modified by any new settings applied from the toolbar.
     * Clicking on an object brings it to the front most of any other objects.
 * Tools
-  * Marker
-  * Color - eyedropper
-  * Color Transparency
-  * Line Thickness (affects marker and shape borders)
-  * Shadow - size/distance/color/transparency
-  * Line - arrow on start/arrow on end/arrow
-  * Shape - square/rounded square/circle/fill color+transparency [the picker for fill color+transparency shoul be same as color from above, it should also offer eyedropper)
-  * Blur - gausian/mosaic
-  * Numbering Objects - Click an unnumbered object to give it a number; Click a numbered object to remove the number; The numbering is recounted on each change
-  * Undo - all
-  * Redo
-  * Feature Size - enlarge/small (affects toolbar, and resize drop points, maybe not the selection stroke border but think about it)
+  * [x] Marker
+  * [x] Color - eyedropper
+  * [x] Color Transparency
+  * [x] Line Thickness (affects marker and shape borders)
+  * [ ] Shadow - size/distance/color/transparency
+  * [x] Line - arrow on start/arrow on end/arrow
+  * [x] Shape - square/rounded square/circle/fill color+transparency [the picker for fill color+transparency shoul be same as color from above, it should also offer eyedropper)
+  * [x] Blur - gausian/mosaic
+  * [ ] Numbering Objects - Click an unnumbered object to give it a number; Click a numbered object to remove the number; The numbering is recounted on each change
+  * [ ] Undo - all
+  * [ ] Redo
+  * [x] Feature Size - enlarge/small (affects toolbar, and resize drop points, maybe not the selection stroke border but think about it)
+    * [ ] allow selection border to go to 0, as otherwise it interferes with zoom view, at 0 show no resize drop points, but invisibly they can still do it at min of 6
 
 ### 1.9
 * [ ] Share to facebook support
