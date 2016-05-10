@@ -18,12 +18,12 @@
   * [ ] In future consider offering user to change hotkey, right now it hardcoded as PrntScrn button on Windows/Linux and Command+3 on Mac
 
 ### 1.8
-* [ ] Redo canvas editor per these tutorials:
+* [x] Redo canvas editor per these tutorials:
   * http://simonsarris.com/blog/510-making-html5-canvas-useful
     * After mimicing that, see how he resized stuff here - http://simonsarris.com/blog/225-canvas-selecting-resizing-shape
 * The editor should be a cross of LightShot, Nimbus, and Easy Screenshot editors
-  * Each object drawn, should be re-selectable and modified by any new settings applied from the toolbar.
-    * Clicking on an object brings it to the front most of any other objects.
+  * [x] Each object drawn, should be re-selectable and modified by any new settings applied from the toolbar.
+    * [x] Clicking on an object brings it to the front most of any other objects.
 * Tools
   * [x] Marker
   * [x] Color - eyedropper
