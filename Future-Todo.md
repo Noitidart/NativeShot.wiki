@@ -48,6 +48,7 @@
 * [ ] in content about pages
 * [ ] install contentComm CommAPI for canvas editors
 * [ ] localize everything and bring bablezilla up to date, start inviting contributors to localize
+* [ ] cut from background tool
 
 ### 1.10
 * [ ] Share to facebook support
