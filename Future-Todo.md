@@ -40,6 +40,13 @@
     * [ ] allow selection border to go to 0, as otherwise it interferes with zoom view, at 0 show no resize drop points, but invisibly they can still do it at min of 6
 
 ### 1.9
+* [ ] fix 1.8 bugs (change button, & close)
+* [ ] add in element send backwards, forwards, backmost, frontmost hotkeys
+  * [ ] add in right click context menu - postponed to future
+* [ ] in content about pages
+* [ ] install CommAPI
+
+### 1.10
 * [ ] Share to facebook support
 * [ ] Sliphover ontop of the option box when have a list of options to pick from or API calls to show status of operations
   * [ ] Options to pick which folder on imgur/dropbox/gdrive the file is uploaded into
@@ -47,6 +54,7 @@
 * [ ] On the ocr.xhtml page, for tesseract, offer drop down to reprocess with a different language
 * [ ] Async XHR in workers
 * [ ] On main.xhtml when click delete it should show another sliphover on top of it to show the status
+* [ ] localize everything
 
 ### Anytime
 * [ ] On options.xhtml the text of quick save folder should be made to fit if too long, do not ellipses though so user can highlight and copy (it has the proper format from sup to span so user can highlight copy and paste to jump to that directory)
