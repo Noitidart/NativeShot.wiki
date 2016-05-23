@@ -46,7 +46,7 @@
 * [ ] add in element send backwards, forwards, backmost, frontmost hotkeys
   * [ ] add in right click context menu - postponed to future
 * [ ] in content about pages
-* [ ] install CommAPI, at least contentComm for canvas editors
+* [ ] install contentComm CommAPI for canvas editors
 
 ### 1.10
 * [ ] Share to facebook support
