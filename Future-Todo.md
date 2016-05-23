@@ -37,14 +37,16 @@
   * [ ] Undo - all
   * [ ] Redo
   * [x] Feature Size - enlarge/small (affects toolbar, and resize drop points, maybe not the selection stroke border but think about it)
-    * [ ] allow selection border to go to 0, as otherwise it interferes with zoom view, at 0 show no resize drop points, but invisibly they can still do it at min of 6
+    * [x] allow selection border to go to 0, as otherwise it interferes with zoom view, at 0 show no resize drop points, but invisibly they can still do it at min of 6
+* [x] Fix quirk on Microsoft Windows, if the user is using a non-default DPI setting, the editor is blurry. (there is no blurriness on the image after processing though so dont worry, the blur is only on the editor)
+* [x] Tie ocr to notification bar
 
 ### 1.9
 * [ ] fix 1.8 bugs (change button, & close)
 * [ ] add in element send backwards, forwards, backmost, frontmost hotkeys
   * [ ] add in right click context menu - postponed to future
 * [ ] in content about pages
-* [ ] install CommAPI
+* [ ] install CommAPI, at least contentComm for canvas editors
 
 ### 1.10
 * [ ] Share to facebook support
@@ -70,7 +72,6 @@
 * [ ] Android support, I am very close and if anyone knows JNI and would like to help I would really appreciate it, here is my work so far: https://gist.github.com/Noitidart/cb6e7c3a102784d04262#file-_ff-addon-snippet-jniscreenshot-js
 * [ ] Fix the quirks on Linux where the special UI (Dock/Taskbar) is in front of the canvas editor, seeming like you cant select in that portion, however you can, clicking there will not click the taskbar.
 * [ ] Fix quirk on Mac OS X when it slides over after delayed screenshot and you focused another app that is fullscreen.
-* [ ] Fix quirk on Microsoft Windows, if the user is using a non-default DPI setting, the editor is blurry. (there is no blurriness on the image after processing though so dont worry, the blur is only on the editor)
 * [ ] Option to show/hide cursor in the screenshot
 * [ ] Switch up all X11 to XCB so it's thread safe for sure (right now i dont know why but x11 calls are not crashing it, i heard maybe its possible to do gfx related work from x11 on another thrad, but dont count it - just go xcb its for sure thread safe)
-* [x] Tie ocr to notification bar
+* [ ] on hover of buttons in notification, show image preivew
