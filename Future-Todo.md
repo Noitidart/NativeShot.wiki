@@ -42,7 +42,7 @@
 * [x] Tie ocr to notification bar
 
 ### 1.9
-* [ ] fix 1.8 bugs (change button, & close)
+* [ ] fix 1.8 bugs (change button, & close, fx 49 beuatify)
 * [ ] add in element send backwards, forwards, backmost, frontmost hotkeys
   * [ ] add in right click context menu to canvas editor - postponed to future
 * [ ] in content about pages
