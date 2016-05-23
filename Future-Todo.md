@@ -44,9 +44,10 @@
 ### 1.9
 * [ ] fix 1.8 bugs (change button, & close)
 * [ ] add in element send backwards, forwards, backmost, frontmost hotkeys
-  * [ ] add in right click context menu - postponed to future
+  * [ ] add in right click context menu to canvas editor - postponed to future
 * [ ] in content about pages
 * [ ] install contentComm CommAPI for canvas editors
+* [ ] localize everything and bring bablezilla up to date, start inviting contributors to localize
 
 ### 1.10
 * [ ] Share to facebook support
@@ -56,7 +57,6 @@
 * [ ] On the ocr.xhtml page, for tesseract, offer drop down to reprocess with a different language
 * [ ] Async XHR in workers
 * [ ] On main.xhtml when click delete it should show another sliphover on top of it to show the status
-* [ ] localize everything
 
 ### Anytime
 * [ ] On options.xhtml the text of quick save folder should be made to fit if too long, do not ellipses though so user can highlight and copy (it has the proper format from sup to span so user can highlight copy and paste to jump to that directory)
