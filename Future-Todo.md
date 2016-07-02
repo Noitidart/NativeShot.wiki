@@ -48,6 +48,8 @@
 * [ ] install CommAPI
 * [ ] localize everything and bring bablezilla up to date, start inviting contributors to localize
 * [ ] Async XHR in workers
+* [ ] Switch to Screencastify action system, so this should eliminate the need for stores on bootstrap and worker side
+* [ ] Try to move FHRFramescript into windowless browser or hidden frame
 
 ### 1.10
 * [ ] add in element send backwards, forwards, backmost, frontmost hotkeys
