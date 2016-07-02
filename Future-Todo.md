@@ -43,20 +43,21 @@
 
 ### 1.9
 * [ ] fix 1.8 bugs (change button, & close, fx 49 beuatify)
-* [ ] add in element send backwards, forwards, backmost, frontmost hotkeys
-  * [ ] add in right click context menu to canvas editor - postponed to future
-* [ ] in content about pages
-* [ ] install contentComm CommAPI for canvas editors
+* [ ] make webprogress listener abort request on localhost load for oauth page
+* [ ] fully react app dashboard
+* [ ] install CommAPI
 * [ ] localize everything and bring bablezilla up to date, start inviting contributors to localize
-* [ ] cut from background tool
+* [ ] Async XHR in workers
 
 ### 1.10
+* [ ] add in element send backwards, forwards, backmost, frontmost hotkeys
+  * [ ] add in right click context menu to canvas editor - postponed to future
+* [ ] cut from background tool
 * [ ] Share to facebook support
 * [ ] Sliphover ontop of the option box when have a list of options to pick from or API calls to show status of operations
   * [ ] Options to pick which folder on imgur/dropbox/gdrive the file is uploaded into
   * [ ] Option to pick Tesseract default language
 * [ ] On the ocr.xhtml page, for tesseract, offer drop down to reprocess with a different language
-* [ ] Async XHR in workers
 * [ ] On main.xhtml when click delete it should show another sliphover on top of it to show the status
 
 ### Anytime
