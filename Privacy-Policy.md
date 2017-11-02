@@ -1,0 +1,1 @@
+NativeShot does not collect any information. It is inline with Mozilla addon privacy. The data stored is only basic oauth information.
